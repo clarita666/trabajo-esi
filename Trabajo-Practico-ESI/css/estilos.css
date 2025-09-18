@@ -1,0 +1,14 @@
+/* Fondo degradado para toda la página */
+    body {
+        background: linear-gradient(135deg, #212250ff, #6c95c2ff);
+        font-family: 'Arial', sans-serif;
+    }
+
+/* Efecto hover en el botón */
+input[type="submit"]:hover {
+    background-color: #324961ff;
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+}
+
+
